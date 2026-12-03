@@ -1,0 +1,8 @@
+{
+  "ignorePatterns": ["tsconfig.json", "next-env.d.ts"],
+  "printWidth": 100,
+  "semi": false,
+  "singleQuote": true,
+  "sortPackageJson": false,
+  "trailingComma": "all"
+}
